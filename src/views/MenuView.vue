@@ -47,8 +47,14 @@
     <div> 
         <button class="mt-3 btn btn-outline-primary" @click="level5">レベル５</button>
     </div>
+    <div class="mt-4 form-check form-switch christmas-switch">
+        <input id="christmasSwitch" v-model="monsterStore.isChristmas" class="form-check-input" type="checkbox" role="switch">
+        <label class="form-check-label" for="christmasSwitch">🎄 クリスマスバージョン</label>
+    </div>
 </template>
 
 <style scoped>
-
+.christmas-switch {
+    display: inline-block;
+}
 </style>
